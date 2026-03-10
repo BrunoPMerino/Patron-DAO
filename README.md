@@ -1,5 +1,8 @@
 ### Universidad de la Sabana
 ### Diseño y Arquitectura de Software
+
+Con ayuda de: Julian Aguilar y Juan David Cruz
+
 #### Tecnologías de persistencia - Frameworks de Persistencia - Introducción a MyBatis
 
 En este taller se utilizará un 'framework' de persistencia. La base de datos que se utilizará tiene los siguientes parámetros:
